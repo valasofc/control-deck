@@ -10,7 +10,7 @@
 
 ### [⬇ دانلود ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
-<img src="images/apps.png" width="760" alt="پنل روی تبلت">
+<img src="images/demo.gif" width="760" alt="پنل روی تبلت">
 
 </div>
 

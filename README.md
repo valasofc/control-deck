@@ -14,7 +14,7 @@
 
 ### [⬇ Download ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
-<img src="docs/images/apps.png" width="760" alt="The panel on a tablet: apps, clock, load, brightness and volume">
+<img src="docs/images/demo.gif" width="760" alt="The panel in use: apps, notes, tools, live charts, a game, themes and the big clock">
 
 </div>
 

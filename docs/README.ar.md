@@ -10,7 +10,7 @@
 
 ### [⬇ تنزيل ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
-<img src="images/apps.png" width="760" alt="اللوحة على جهاز لوحي">
+<img src="images/demo.gif" width="760" alt="اللوحة على جهاز لوحي">
 
 </div>
 

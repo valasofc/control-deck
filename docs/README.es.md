@@ -10,7 +10,7 @@
 
 ### [⬇ Descargar ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
-<img src="images/apps.png" width="760" alt="El panel en una tableta">
+<img src="images/demo.gif" width="760" alt="El panel en una tableta">
 
 </div>
 

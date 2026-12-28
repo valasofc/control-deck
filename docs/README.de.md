@@ -10,7 +10,7 @@
 
 ### [⬇ ControlDeckSetup.exe herunterladen](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
-<img src="images/apps.png" width="760" alt="Das Bedienfeld auf einem Tablet">
+<img src="images/demo.gif" width="760" alt="Das Bedienfeld auf einem Tablet">
 
 </div>
 
