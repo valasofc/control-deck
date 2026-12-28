@@ -89,7 +89,7 @@
 
 ## البناء من المصدر
 
-تحتاج إلى [Node.js](https://nodejs.org) 26 بنسخة 64 بت في مجلده المعتاد. مترجم <span dir="ltr">C#</span> موجود في ويندوز، ولا حزم أخرى مطلوبة.
+تحتاج إلى [Node.js](https://nodejs.org) 26 بنسخة 64 بت في مجلده المعتاد. مترجم &lrm;C#&lrm; موجود في ويندوز، ولا حزم أخرى مطلوبة.
 
 </div>
 
@@ -103,7 +103,7 @@ powershell -ExecutionPolicy Bypass -File app\package.ps1
 
 ## الترخيص
 
-يُنشر هذا المشروع بترخيص [MIT](../LICENSE) (<span dir="ltr">© 2026 Valas</span>). الاستخدام والتعديل والمشاركة متاحة للجميع بشرط بقاء إشعار حقوق النشر.
+يُنشر هذا المشروع بترخيص [MIT](../LICENSE) (&lrm;© 2026 Valas&lrm;). الاستخدام والتعديل والمشاركة متاحة للجميع بشرط بقاء إشعار حقوق النشر.
 
 يتضمن ملف التثبيت أيضًا [Node.js](../app/node-license.txt) وخط [Vazirmatn](https://github.com/rastikerdar/vazirmatn) من تصميم Saber Rastikerdar ([رخصة SIL OFL](../app/vazirmatn-license.txt))، وقد عُدّل موضع سطره لإصدارات Safari القديمة. أسماء المنتجات وشعاراتها ملك لأصحابها، ولا يرتبط هذا المشروع بهم.
 
