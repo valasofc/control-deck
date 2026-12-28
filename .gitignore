@@ -1,0 +1,9 @@
+# Personal: PIN, sign-in secret, notes, connections, icons, chosen apps
+data/
+buttons.json
+*.deck
+
+# Built by app\package.ps1; the setup file is under Releases
+*.exe
+installed.txt
+runtime/

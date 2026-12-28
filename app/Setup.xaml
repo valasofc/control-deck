@@ -1,0 +1,32 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Control Deck Setup" Width="460" SizeToContent="Height" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Background="#17202B" Foreground="#F4F1EA" FontFamily="Segoe UI" FontSize="14" UseLayoutRounding="True">
+ <Window.Resources>
+  <SolidColorBrush x:Key="Card" Color="#1FFFFFFF"/>
+  <Style x:Key="Focus"><Setter Property="Control.Template"><Setter.Value><ControlTemplate><Rectangle Margin="-3" RadiusX="12" RadiusY="12" Stroke="#F2B04E" StrokeThickness="1.5"/></ControlTemplate></Setter.Value></Setter></Style>
+  <Style TargetType="Button">
+   <Setter Property="Foreground" Value="#F4F1EA"/><Setter Property="Background" Value="{StaticResource Card}"/><Setter Property="Padding" Value="15,7"/>
+   <Setter Property="Cursor" Value="Hand"/><Setter Property="FocusVisualStyle" Value="{StaticResource Focus}"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Grid><Border Background="{TemplateBinding Background}" CornerRadius="10"/><Border x:Name="h" Background="#1AFFFFFF" CornerRadius="10" Opacity="0"/>
+     <ContentPresenter Margin="{TemplateBinding Padding}" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center"/></Grid>
+    <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="h" Property="Opacity" Value="1"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.4"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="CheckBox">
+   <Setter Property="Cursor" Value="Hand"/><Setter Property="Foreground" Value="#F4F1EA"/><Setter Property="FocusVisualStyle" Value="{StaticResource Focus}"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="CheckBox">
+    <DockPanel Background="Transparent"><Border x:Name="t" DockPanel.Dock="Right" Width="42" Height="24" CornerRadius="12" Background="#33FFFFFF" VerticalAlignment="Center" Margin="14,0,0,0">
+      <Ellipse x:Name="k" Width="18" Height="18" Fill="#F4F1EA" HorizontalAlignment="Left" Margin="3,0"/></Border><ContentPresenter VerticalAlignment="Center"/></DockPanel>
+    <ControlTemplate.Triggers><Trigger Property="IsChecked" Value="True"><Setter TargetName="t" Property="Background" Value="#F2B04E"/><Setter TargetName="k" Property="HorizontalAlignment" Value="Right"/><Setter TargetName="k" Property="Fill" Value="#14181D"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value="0.45"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <StackPanel Margin="30,28">
+  <StackPanel Orientation="Horizontal"><Image x:Name="logo" Width="52" Height="52"/><StackPanel Margin="16,0,0,0" VerticalAlignment="Center"><TextBlock Text="Control Deck" FontSize="23" FontWeight="SemiBold"/><TextBlock Text="Control this PC from a phone or tablet" Foreground="#9AA6B1"/></StackPanel></StackPanel>
+  <CheckBox x:Name="auto" Content="Start with Windows" IsChecked="True" Margin="0,28,0,0"/>
+  <CheckBox x:Name="desk" Content="Icon on the desktop" IsChecked="True" Margin="0,14,0,0"/>
+  <CheckBox x:Name="wifi" Content="Let devices on my Wi-Fi connect" IsChecked="True" Margin="0,14,0,0"/>
+  <TextBlock x:Name="text" Text="Everything needed is inside this file." Foreground="#9AA6B1" TextWrapping="Wrap" Margin="0,24,0,0" MinHeight="38"/>
+  <ProgressBar x:Name="bar" Height="5" Margin="0,6,0,0" Foreground="#F2B04E" Background="#22FFFFFF" BorderThickness="0" Visibility="Hidden"/>
+  <Button x:Name="go" Content="Install" Background="#F2B04E" Foreground="#14181D" FontWeight="SemiBold" Padding="15,11" Margin="0,16,0,0" IsDefault="True"/>
+ </StackPanel>
+</Window>

@@ -1,0 +1,9 @@
+* text=auto
+*.cmd text eol=crlf
+*.cs text eol=lf
+*.xaml text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.png binary
+*.ico binary
+*.ttf binary
