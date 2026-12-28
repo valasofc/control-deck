@@ -10,7 +10,7 @@
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-2d7dd2)
 [![MIT license](https://img.shields.io/badge/license-MIT-4caf7d)](LICENSE)
 
-**English** · [فارسی](docs/README.fa.md) · [العربية](docs/README.ar.md) · [Türkçe](docs/README.tr.md) · [Deutsch](docs/README.de.md) · [Español](docs/README.es.md)
+**English** · [فارسی](docs/README.fa.md) &lrm;·&lrm; [العربية](docs/README.ar.md) · [Türkçe](docs/README.tr.md) · [Deutsch](docs/README.de.md) · [Español](docs/README.es.md)
 
 ### [⬇ Download ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 

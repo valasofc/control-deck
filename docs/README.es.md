@@ -6,7 +6,7 @@
 
 **Convierte una tableta o un teléfono antiguo en un panel de control para tu PC con Windows.**
 
-[English](../README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · **Español**
+[English](../README.md) · [فارسی](README.fa.md) &lrm;·&lrm; [العربية](README.ar.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · **Español**
 
 ### [⬇ Descargar ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 

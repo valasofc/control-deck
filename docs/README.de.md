@@ -6,7 +6,7 @@
 
 **Macht aus einem alten Tablet oder Handy ein Bedienfeld für deinen Windows-PC.**
 
-[English](../README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [Türkçe](README.tr.md) · **Deutsch** · [Español](README.es.md)
+[English](../README.md) · [فارسی](README.fa.md) &lrm;·&lrm; [العربية](README.ar.md) · [Türkçe](README.tr.md) · **Deutsch** · [Español](README.es.md)
 
 ### [⬇ ControlDeckSetup.exe herunterladen](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 

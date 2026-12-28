@@ -6,7 +6,7 @@
 
 **تبلت یا گوشی قدیمی‌تان را به پنل کنترل کامپیوتر ویندوزی تبدیل کنید.**
 
-[English](../README.md) · **فارسی** · [العربية](README.ar.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
+[English](../README.md) · **فارسی** &lrm;·&lrm; [العربية](README.ar.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [Español](README.es.md)
 
 ### [⬇ دانلود ControlDeckSetup.exe](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
@@ -91,7 +91,7 @@
 
 ## ساختن از روی کد
 
-نسخه‌ی ۶۴ بیتی [Node.js](https://nodejs.org) 26 باید در پوشه‌ی معمول خودش نصب باشد. کامپایلر C#‎ همراه ویندوز است و بسته‌ی دیگری لازم نیست.
+نسخه‌ی ۶۴ بیتی [Node.js](https://nodejs.org) 26 باید در پوشه‌ی معمول خودش نصب باشد. کامپایلر <span dir="ltr">C#</span> همراه ویندوز است و بسته‌ی دیگری لازم نیست.
 
 </div>
 
@@ -105,7 +105,7 @@ powershell -ExecutionPolicy Bypass -File app\package.ps1
 
 ## مجوز
 
-[MIT](../LICENSE) © 2026 Valas. استفاده، تغییر و پخش آزاد است، به شرطی که متن کپی‌رایت بماند.
+این پروژه با مجوز [MIT](../LICENSE) منتشر شده است (<span dir="ltr">© 2026 Valas</span>). استفاده، تغییر و پخش آزاد است، به شرطی که متن کپی‌رایت بماند.
 
 فایل نصب [Node.js](../app/node-license.txt) و فونت [وزیرمتن](https://github.com/rastikerdar/vazirmatn) کار صابر راستی‌کردار ([مجوز SIL OFL](../app/vazirmatn-license.txt)) را هم دارد؛ جای خط این فونت برای Safari قدیمی تغییر کرده است. نام و لوگوی محصولات متعلق به صاحبانشان است و این پروژه به آن‌ها وابسته نیست.
 

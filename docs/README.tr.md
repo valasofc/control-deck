@@ -6,7 +6,7 @@
 
 **Eski tabletinizi veya telefonunuzu Windows bilgisayarınız için bir kontrol paneline dönüştürün.**
 
-[English](../README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · **Türkçe** · [Deutsch](README.de.md) · [Español](README.es.md)
+[English](../README.md) · [فارسی](README.fa.md) &lrm;·&lrm; [العربية](README.ar.md) · **Türkçe** · [Deutsch](README.de.md) · [Español](README.es.md)
 
 ### [⬇ ControlDeckSetup.exe dosyasını indir](https://github.com/valasofc/control-deck/releases/latest/download/ControlDeckSetup.exe)
 
