@@ -39,9 +39,9 @@ Wenn bei dir ein altes Tablet in der Schublade liegt, ist dieses Projekt für di
 Außerdem: 12 Designs, 10 Uhren, fünf Kalender (gregorianisch, persisch, islamisch, hebräisch, buddhistisch), Warnungen bei schwachem Akku, Hitze und vollem Speicher sowie Export und Import der Einstellungen. Programm und Bedienfeld sind auf Englisch.
 
 <table>
-<tr><td><img src="images/notes.png" alt="Notizen"></td><td><img src="images/tools.png" alt="Werkzeuge"></td></tr>
-<tr><td><img src="images/system.png" alt="System"></td><td><img src="images/clock.png" alt="Große Uhr"></td></tr>
-<tr><td><img src="images/games.png" alt="Spiele"></td><td><img src="images/program.png" alt="Das Programm auf dem PC"></td></tr>
+<tr><td width="50%"><img src="images/notes.png" alt="Notizen"></td><td width="50%"><img src="images/tools.png" alt="Werkzeuge"></td></tr>
+<tr><td width="50%"><img src="images/system.png" alt="System"></td><td width="50%"><img src="images/clock.png" alt="Große Uhr"></td></tr>
+<tr><td width="50%"><img src="images/games.png" alt="Spiele"></td><td width="50%"><img src="images/program.png" alt="Das Programm auf dem PC"></td></tr>
 </table>
 
 ## Installation

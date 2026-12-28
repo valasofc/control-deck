@@ -39,9 +39,9 @@ Si tienes una tableta vieja en un cajón, este proyecto es para ti.
 Además: 12 temas, 10 relojes, cinco calendarios (gregoriano, persa, islámico, hebreo y budista), avisos de batería baja, calor y memoria llena, y exportación e importación de tu configuración. El programa y el panel están en inglés.
 
 <table>
-<tr><td><img src="images/notes.png" alt="Notas"></td><td><img src="images/tools.png" alt="Herramientas"></td></tr>
-<tr><td><img src="images/system.png" alt="Sistema"></td><td><img src="images/clock.png" alt="Reloj grande"></td></tr>
-<tr><td><img src="images/games.png" alt="Juegos"></td><td><img src="images/program.png" alt="El programa en el PC"></td></tr>
+<tr><td width="50%"><img src="images/notes.png" alt="Notas"></td><td width="50%"><img src="images/tools.png" alt="Herramientas"></td></tr>
+<tr><td width="50%"><img src="images/system.png" alt="Sistema"></td><td width="50%"><img src="images/clock.png" alt="Reloj grande"></td></tr>
+<tr><td width="50%"><img src="images/games.png" alt="Juegos"></td><td width="50%"><img src="images/program.png" alt="El programa en el PC"></td></tr>
 </table>
 
 ## Instalación

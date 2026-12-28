@@ -43,9 +43,9 @@
 </div>
 
 <table>
-<tr><td><img src="images/notes.png" alt="الملاحظات"></td><td><img src="images/tools.png" alt="الأدوات"></td></tr>
-<tr><td><img src="images/system.png" alt="النظام"></td><td><img src="images/clock.png" alt="الساعة الكبيرة"></td></tr>
-<tr><td><img src="images/games.png" alt="الألعاب"></td><td><img src="images/program.png" alt="البرنامج على الحاسوب"></td></tr>
+<tr><td width="50%"><img src="images/notes.png" alt="الملاحظات"></td><td width="50%"><img src="images/tools.png" alt="الأدوات"></td></tr>
+<tr><td width="50%"><img src="images/system.png" alt="النظام"></td><td width="50%"><img src="images/clock.png" alt="الساعة الكبيرة"></td></tr>
+<tr><td width="50%"><img src="images/games.png" alt="الألعاب"></td><td width="50%"><img src="images/program.png" alt="البرنامج على الحاسوب"></td></tr>
 </table>
 
 <div dir="rtl">

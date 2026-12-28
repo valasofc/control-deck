@@ -43,9 +43,9 @@ If you have an old tablet in a drawer, this is for you.
 Also: 12 themes, 10 clock faces, five calendars (Gregorian, Persian, Islamic, Hebrew, Buddhist), Persian or English dates and digits, warnings for low battery, heat and full memory, and export and import of your setup.
 
 <table>
-<tr><td><img src="docs/images/notes.png" alt="Notes"></td><td><img src="docs/images/tools.png" alt="Tools"></td></tr>
-<tr><td><img src="docs/images/system.png" alt="System"></td><td><img src="docs/images/clock.png" alt="Big clock"></td></tr>
-<tr><td><img src="docs/images/games.png" alt="Games"></td><td><img src="docs/images/program.png" alt="The program on the PC"></td></tr>
+<tr><td width="50%"><img src="docs/images/notes.png" alt="Notes"></td><td width="50%"><img src="docs/images/tools.png" alt="Tools"></td></tr>
+<tr><td width="50%"><img src="docs/images/system.png" alt="System"></td><td width="50%"><img src="docs/images/clock.png" alt="Big clock"></td></tr>
+<tr><td width="50%"><img src="docs/images/games.png" alt="Games"></td><td width="50%"><img src="docs/images/program.png" alt="The program on the PC"></td></tr>
 </table>
 
 ## Install

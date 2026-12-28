@@ -39,9 +39,9 @@ Böylece bilgisayarımın kontrol paneli oldu: uygulamalarımı açıyor, bilgis
 Ayrıca: 12 tema, 10 saat görünümü, beş takvim (Miladi, İran, Hicri, İbrani, Budist), düşük pil, ısı ve dolu bellek uyarıları, ayarları dışa ve içe aktarma. Programın ve panelin dili İngilizcedir.
 
 <table>
-<tr><td><img src="images/notes.png" alt="Notlar"></td><td><img src="images/tools.png" alt="Araçlar"></td></tr>
-<tr><td><img src="images/system.png" alt="Sistem"></td><td><img src="images/clock.png" alt="Büyük saat"></td></tr>
-<tr><td><img src="images/games.png" alt="Oyunlar"></td><td><img src="images/program.png" alt="Bilgisayardaki program"></td></tr>
+<tr><td width="50%"><img src="images/notes.png" alt="Notlar"></td><td width="50%"><img src="images/tools.png" alt="Araçlar"></td></tr>
+<tr><td width="50%"><img src="images/system.png" alt="Sistem"></td><td width="50%"><img src="images/clock.png" alt="Büyük saat"></td></tr>
+<tr><td width="50%"><img src="images/games.png" alt="Oyunlar"></td><td width="50%"><img src="images/program.png" alt="Bilgisayardaki program"></td></tr>
 </table>
 
 ## Kurulum

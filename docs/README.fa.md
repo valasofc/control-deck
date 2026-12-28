@@ -45,9 +45,9 @@
 </div>
 
 <table>
-<tr><td><img src="images/notes.png" alt="یادداشت‌ها"></td><td><img src="images/tools.png" alt="ابزارها"></td></tr>
-<tr><td><img src="images/system.png" alt="سیستم"></td><td><img src="images/clock.png" alt="ساعت بزرگ"></td></tr>
-<tr><td><img src="images/games.png" alt="بازی‌ها"></td><td><img src="images/program.png" alt="برنامه روی کامپیوتر"></td></tr>
+<tr><td width="50%"><img src="images/notes.png" alt="یادداشت‌ها"></td><td width="50%"><img src="images/tools.png" alt="ابزارها"></td></tr>
+<tr><td width="50%"><img src="images/system.png" alt="سیستم"></td><td width="50%"><img src="images/clock.png" alt="ساعت بزرگ"></td></tr>
+<tr><td width="50%"><img src="images/games.png" alt="بازی‌ها"></td><td width="50%"><img src="images/program.png" alt="برنامه روی کامپیوتر"></td></tr>
 </table>
 
 <div dir="rtl">
