@@ -60,8 +60,8 @@
 4. امسح الرمز الظاهر في البرنامج بجهازك، أو اكتب العنوان في متصفحه.
 5. أدخل رمز PIN الظاهر في البرنامج.
 6. ليظهر كتطبيق:
-   - **iPad وiPhone:** في Safari اضغط Share ثم Add to Home Screen.
-   - **Android:** في Chrome افتح قائمة ⋮ ثم Add to Home screen.
+   - **على iPad وiPhone:** في Safari اضغط Share ثم Add to Home Screen.
+   - **على Android:** في Chrome افتح قائمة ⋮ ثم Add to Home screen.
 
 **التحديث:** شغّل ملف التثبيت الأحدث واختر **Update**. تبقى تطبيقاتك وملاحظاتك ورمز PIN.
 
